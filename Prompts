@@ -1,0 +1,28 @@
+Prompts
+Prompts Lumu 
+Use Gemini Neon con ajuste High en antigravity UI para el punto 1 y luego VS code con antigravity extension para el resto de prompts.
+
+
+(para este prompt 1 ya mi agente tenia el archivo de la descripción  del punto 1 del proyecto , la url y estaba conectado a Playwright MCP, también tenia el código inicial de los casos de prueba que hice con playwright code gen manualmente)
+
+1. navegue al sitio web y cree el archivo agents.md y los casos de prueba con python pytest siguiendo el plan.md , añada los happy paths y tambien boundaries conditions y negative testcases. Adjunto el archivo 
+2. please scan and understand this project in the folder lumu-sdet-test 2 do not commit changes.
+3. please create a readme file to upload in github in order to explain to lumu QA team how to run the E2E suit from scratch do not extend the file and be straight forward.
+4. please refactor the readme file with the playwright installation commands.
+
+****************
+5.Prompt de CI (tomado de experiencias anteriores): 
+Inspect this repository first (`requirements.txt`, `pytest.ini`, test directories, and where the test execution summary reports are generated), then add a clean, Senior QA-grade GitHub Actions CI workflow at `.github/workflows/ci.yml`.
+
+Requirements:
+1. Triggers: run on `push` to `main`, `pull_request` targeting `main`, and `workflow_dispatch` (manual trigger).
+2. Add `concurrency` (`cancel-in-progress: true`) per branch/ref and a sensible `timeout-minutes: 15` guard.
+3. Keep it focused on CI only (no CD/deployment, no unnecessary over-engineering).
+4. If the repository contains both fast unit/CLI tests and Playwright browser E2E tests, split them into separate jobs so unit tests run fast without installing Chromium; if it only contains the Playwright suite, use a single clean job.
+5. Setup step: use `actions/checkout@v4`, `actions/setup-python@v5` (Python 3.12 with `cache: 'pip'`), install `requirements.txt`, and run `playwright install --with-deps chromium` only in the job that needs Playwright.
+6. Execution & Reporting:
+   - Run `pytest` using the repository's existing configuration and paths.
+   - Append the generated Markdown summary report (if present) to `$GITHUB_STEP_SUMMARY` with `if: always()` so the scenario pass/fail table renders directly in the GitHub Actions summary UI.
+   - Upload the reports directory (and any Playwright failure artifacts/traces if generated) via `actions/upload-artifact@v4` with `if: always()` and `retention-days: 14`.
+7. Update `README.md` with a concise "Continuous Integration (GitHub Actions)" section explaining how CI runs and where to inspect the summary report artifacts.
+8. Validate the YAML syntax and confirm all paths referenced in `.github/workflows/ci.yml` match the actual files in this repository.
