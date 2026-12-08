@@ -15,8 +15,8 @@ End-to-end automated test suite built with **Python**, **Pytest**, and **Playwri
 
 ### 2.1 Clone & Activate Virtual Environment
 ```bash
-git clone <REPOSITORY_URL>
-cd <REPOSITORY_FOLDER>
+git clone https://github.com/migueai17bus-svg/lumu-sdet-test.git
+cd lumu-sdet-test
 
 python3 -m venv .venv
 source .venv/bin/activate          # macOS / Linux
