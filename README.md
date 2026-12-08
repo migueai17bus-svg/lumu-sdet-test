@@ -85,9 +85,23 @@ To write reports to a custom folder, pass `--summary-report-dir <PATH>`.
 
 ---
 
-## 5. Project Structure
+## 5. Continuous Integration (GitHub Actions)
+
+The CI pipeline (`.github/workflows/ci.yml`) runs automatically on `push` to `main`, `pull_request` targeting `main`, and manually via **Actions -> CI -> Run workflow** (`workflow_dispatch`):
+
+- **Jobs (Python 3.12 on Ubuntu):**
+  - `Unit Tests (Reporter & Parsers)` – Runs `test_summary_reporter.py` quickly without installing browser binaries.
+  - `E2E Tests (Playwright Chromium)` – Installs Chromium (`playwright install --with-deps chromium`) and executes all 15 E2E scenarios in `test_word_counter.py`.
+- **Where to Inspect Reports & Artifacts:**
+  - **Live Run Summary:** Open the workflow run in the GitHub **Actions** tab to view `summary-report.md` rendered directly inside the job summary page.
+  - **Artifacts (14-day retention):** Scroll to the **Artifacts** section of the workflow run to download `e2e-test-reports` and `unit-test-reports` (`summary-report.{html,md,json}` plus any Playwright failure traces, screenshots, and videos under `test-results/`).
+
+---
+
+## 6. Project Structure
 
 ```text
+├── .github/workflows/ci.yml                     # GitHub Actions CI pipeline (unit + Playwright E2E)
 ├── pytest.ini                                   # Pytest settings and test markers
 ├── requirements.txt                             # Python dependencies
 └── automated-tests/

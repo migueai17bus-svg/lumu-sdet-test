@@ -1,11 +1,11 @@
 {
   "target_url": "https://wordcounter.net/",
-  "generated_at_utc": "2026-12-08 08:36:20 UTC",
+  "generated_at_utc": "2026-12-08 11:53:56 UTC",
   "total_executed": 21,
   "total_passed": 21,
   "total_failed": 0,
   "total_skipped": 0,
-  "total_duration_seconds": 31.64,
+  "total_duration_seconds": 23.541,
   "scenarios": [
     {
       "nodeid": "automated-tests/tests/test_summary_reporter.py::WordCounterParserTests::test_build_summary_counter_pattern_plural_singular_and_thousands",
@@ -13,7 +13,7 @@
       "title": "test_build_summary_counter_pattern_plural_singular_and_thousands",
       "category": "general",
       "status": "PASSED",
-      "duration_seconds": 0.0037974570877850056,
+      "duration_seconds": 0.0006304171402007341,
       "error_description": null
     },
     {
@@ -22,7 +22,7 @@
       "title": "test_parse_keyword_badge_invalid_raises",
       "category": "general",
       "status": "PASSED",
-      "duration_seconds": 0.00047499872744083405,
+      "duration_seconds": 0.00015966594219207764,
       "error_description": null
     },
     {
@@ -31,7 +31,7 @@
       "title": "test_parse_keyword_badge_valid",
       "category": "general",
       "status": "PASSED",
-      "duration_seconds": 0.00021150079555809498,
+      "duration_seconds": 0.00014570914208889008,
       "error_description": null
     },
     {
@@ -40,7 +40,7 @@
       "title": "test_extract_concise_error_prefers_pytest_e_lines",
       "category": "general",
       "status": "PASSED",
-      "duration_seconds": 0.00015354203060269356,
+      "duration_seconds": 0.0001377076841890812,
       "error_description": null
     },
     {
@@ -49,7 +49,7 @@
       "title": "test_parse_scenario_metadata_extracts_id_and_title",
       "category": "general",
       "status": "PASSED",
-      "duration_seconds": 0.000253541162237525,
+      "duration_seconds": 0.000393416965380311,
       "error_description": null
     },
     {
@@ -58,7 +58,7 @@
       "title": "test_summary_reporter_tracks_passed_failed_and_writes_all_formats",
       "category": "general",
       "status": "PASSED",
-      "duration_seconds": 0.0013464579824358225,
+      "duration_seconds": 0.0014453341718763113,
       "error_description": null
     },
     {
@@ -67,7 +67,7 @@
       "title": "Validate words, characters, and distinct Top 3 keywords on standard text.",
       "category": "happy_path",
       "status": "PASSED",
-      "duration_seconds": 2.3611219169106334,
+      "duration_seconds": 1.5332482072990388,
       "error_description": null
     },
     {
@@ -76,7 +76,7 @@
       "title": "Validate multi-line paragraph counts and default stop-word exclusion.",
       "category": "happy_path",
       "status": "PASSED",
-      "duration_seconds": 2.1248052490409464,
+      "duration_seconds": 0.7871215420309454,
       "error_description": null
     },
     {
@@ -85,7 +85,7 @@
       "title": "Validate mixed-case and punctuated words normalize in Keyword Density.",
       "category": "happy_path",
       "status": "PASSED",
-      "duration_seconds": 0.9452877091243863,
+      "duration_seconds": 0.8063665416557342,
       "error_description": null
     },
     {
@@ -94,7 +94,7 @@
       "title": "Validate live reactive update of words, characters, and Top 3 on edit.",
       "category": "happy_path",
       "status": "PASSED",
-      "duration_seconds": 1.0609924579039216,
+      "duration_seconds": 0.8958301248494536,
       "error_description": null
     },
     {
@@ -103,7 +103,7 @@
       "title": "Validate hyphenated compound words remain intact in counts and Top 3.",
       "category": "happy_path",
       "status": "PASSED",
-      "duration_seconds": 0.8937170011922717,
+      "duration_seconds": 0.7892363336868584,
       "error_description": null
     },
     {
@@ -112,7 +112,7 @@
       "title": "Validate zero-state boundary on initial load and after clearing text.",
       "category": "boundary",
       "status": "PASSED",
-      "duration_seconds": 4.014623708091676,
+      "duration_seconds": 3.290008832933381,
       "error_description": null
     },
     {
@@ -121,7 +121,7 @@
       "title": "Validate minimum non-empty boundary (1 word / 1 character singular labels).",
       "category": "boundary",
       "status": "PASSED",
-      "duration_seconds": 2.876685665687546,
+      "duration_seconds": 2.433182207867503,
       "error_description": null
     },
     {
@@ -130,7 +130,7 @@
       "title": "Validate Keyword Density when fewer than 3 unique keywords exist.",
       "category": "boundary",
       "status": "PASSED",
-      "duration_seconds": 0.9457672082353383,
+      "duration_seconds": 1.1303977498319,
       "error_description": null
     },
     {
@@ -139,7 +139,7 @@
       "title": "Validate tie-breaking order when Top 3 keywords have equal repetitions.",
       "category": "boundary",
       "status": "PASSED",
-      "duration_seconds": 2.0841484169941396,
+      "duration_seconds": 0.7919443328864872,
       "error_description": null
     },
     {
@@ -148,7 +148,7 @@
       "title": "Validate high-volume 600-word payload accuracy across counters and Top 3.",
       "category": "boundary",
       "status": "PASSED",
-      "duration_seconds": 0.9660863752942532,
+      "duration_seconds": 0.8143592509441078,
       "error_description": null
     },
     {
@@ -157,7 +157,7 @@
       "title": "Validate spaces-only input counts characters but 0 words and 0 keywords.",
       "category": "negative",
       "status": "PASSED",
-      "duration_seconds": 2.820088208653033,
+      "duration_seconds": 2.4190712918061763,
       "error_description": null
     },
     {
@@ -166,7 +166,7 @@
       "title": "Validate line-breaks-only input does not inflate words or characters.",
       "category": "negative",
       "status": "PASSED",
-      "duration_seconds": 2.99575887597166,
+      "duration_seconds": 2.3443417069502175,
       "error_description": null
     },
     {
@@ -175,7 +175,7 @@
       "title": "Validate pure special symbols count as characters only, not words/keywords.",
       "category": "negative",
       "status": "PASSED",
-      "duration_seconds": 3.2501746672205627,
+      "duration_seconds": 2.3390763339120895,
       "error_description": null
     },
     {
@@ -184,7 +184,7 @@
       "title": "Validate stop-words-only input counts words/chars but leaves Keyword Density empty.",
       "category": "negative",
       "status": "PASSED",
-      "duration_seconds": 3.2254071680363268,
+      "duration_seconds": 2.3516986668109894,
       "error_description": null
     },
     {
@@ -193,7 +193,7 @@
       "title": "Validate repeated numbers and symbol noise do not enter Keyword Density.",
       "category": "negative",
       "status": "PASSED",
-      "duration_seconds": 1.0689826251473278,
+      "duration_seconds": 0.8121825829148293,
       "error_description": null
     }
   ],
