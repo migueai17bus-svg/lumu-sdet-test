@@ -116,3 +116,33 @@ The CI pipeline (`.github/workflows/ci.yml`) runs automatically on `push` to `ma
         ├── test_word_counter.py                 # 15 E2E scenarios (happy_path, boundary, negative)
         └── test_summary_reporter.py             # Offline unit tests for reporter & parsers
 ```
+## 7. Word Frequency Counter
+
+Standalone Python CLI utility (`word-frequency-counter/word_frequency.py`) using only the Python standard library (`re`, `sys`). It reads a UTF-8 text file line by line and outputs the total word count, total character count (excluding line breaks), and a descending word frequency histogram.
+
+### Run on the Sample File
+```bash
+python3 word-frequency-counter/word_frequency.py word-frequency-counter/sample.txt
+```
+
+### Example Output
+```text
+16 words
+116 characters
+
+lumu: 6
+illuminates: 3
+attacks: 2
+and: 2
+adversaries: 2
+all: 1
+```
+
+### Key Details & Complexity
+- **Tokenization & Ordering:** Words are normalized to lowercase and extracted using the regex `\w+`; results are sorted descending by count, preserving first-appearance order on ties.
+- **Character Counting:** Trailing `\r` and `\n` line breaks are stripped before counting characters.
+- **Error Handling:** Validates CLI arguments and handles `FileNotFoundError`, `IsADirectoryError`, `PermissionError`, and `UnicodeDecodeError` by printing an error to `stderr` and exiting with status `1`.
+- **Time Complexity:** `O(C + U log U)` — processes all `C` characters in a single pass (`O(C)`) with `O(1)` average dictionary lookups, then sorts `U` unique words using Timsort (`O(U log U)`).
+- **Space Complexity:** `O(U + L)` — streams one line at a time (`L` characters in memory) while storing only the `U` unique words and their counts.
+
+---
