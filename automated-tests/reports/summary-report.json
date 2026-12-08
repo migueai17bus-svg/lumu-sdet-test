@@ -1,0 +1,201 @@
+{
+  "target_url": "https://wordcounter.net/",
+  "generated_at_utc": "2026-12-08 08:36:20 UTC",
+  "total_executed": 21,
+  "total_passed": 21,
+  "total_failed": 0,
+  "total_skipped": 0,
+  "total_duration_seconds": 31.64,
+  "scenarios": [
+    {
+      "nodeid": "automated-tests/tests/test_summary_reporter.py::WordCounterParserTests::test_build_summary_counter_pattern_plural_singular_and_thousands",
+      "scenario_id": "test_build_summary_counter_pattern_plural_singular_and_thousands",
+      "title": "test_build_summary_counter_pattern_plural_singular_and_thousands",
+      "category": "general",
+      "status": "PASSED",
+      "duration_seconds": 0.0037974570877850056,
+      "error_description": null
+    },
+    {
+      "nodeid": "automated-tests/tests/test_summary_reporter.py::WordCounterParserTests::test_parse_keyword_badge_invalid_raises",
+      "scenario_id": "test_parse_keyword_badge_invalid_raises",
+      "title": "test_parse_keyword_badge_invalid_raises",
+      "category": "general",
+      "status": "PASSED",
+      "duration_seconds": 0.00047499872744083405,
+      "error_description": null
+    },
+    {
+      "nodeid": "automated-tests/tests/test_summary_reporter.py::WordCounterParserTests::test_parse_keyword_badge_valid",
+      "scenario_id": "test_parse_keyword_badge_valid",
+      "title": "test_parse_keyword_badge_valid",
+      "category": "general",
+      "status": "PASSED",
+      "duration_seconds": 0.00021150079555809498,
+      "error_description": null
+    },
+    {
+      "nodeid": "automated-tests/tests/test_summary_reporter.py::SummaryReporterTests::test_extract_concise_error_prefers_pytest_e_lines",
+      "scenario_id": "test_extract_concise_error_prefers_pytest_e_lines",
+      "title": "test_extract_concise_error_prefers_pytest_e_lines",
+      "category": "general",
+      "status": "PASSED",
+      "duration_seconds": 0.00015354203060269356,
+      "error_description": null
+    },
+    {
+      "nodeid": "automated-tests/tests/test_summary_reporter.py::SummaryReporterTests::test_parse_scenario_metadata_extracts_id_and_title",
+      "scenario_id": "test_parse_scenario_metadata_extracts_id_and_title",
+      "title": "test_parse_scenario_metadata_extracts_id_and_title",
+      "category": "general",
+      "status": "PASSED",
+      "duration_seconds": 0.000253541162237525,
+      "error_description": null
+    },
+    {
+      "nodeid": "automated-tests/tests/test_summary_reporter.py::SummaryReporterTests::test_summary_reporter_tracks_passed_failed_and_writes_all_formats",
+      "scenario_id": "test_summary_reporter_tracks_passed_failed_and_writes_all_formats",
+      "title": "test_summary_reporter_tracks_passed_failed_and_writes_all_formats",
+      "category": "general",
+      "status": "PASSED",
+      "duration_seconds": 0.0013464579824358225,
+      "error_description": null
+    },
+    {
+      "nodeid": "automated-tests/tests/test_word_counter.py::test_hp_01_standard_text_with_distinct_top_three_keywords[chromium]",
+      "scenario_id": "TC-HP-01",
+      "title": "Validate words, characters, and distinct Top 3 keywords on standard text.",
+      "category": "happy_path",
+      "status": "PASSED",
+      "duration_seconds": 2.3611219169106334,
+      "error_description": null
+    },
+    {
+      "nodeid": "automated-tests/tests/test_word_counter.py::test_hp_02_multiline_text_with_default_stop_word_filtering[chromium]",
+      "scenario_id": "TC-HP-02",
+      "title": "Validate multi-line paragraph counts and default stop-word exclusion.",
+      "category": "happy_path",
+      "status": "PASSED",
+      "duration_seconds": 2.1248052490409464,
+      "error_description": null
+    },
+    {
+      "nodeid": "automated-tests/tests/test_word_counter.py::test_hp_03_case_insensitivity_and_punctuation_normalization[chromium]",
+      "scenario_id": "TC-HP-03",
+      "title": "Validate mixed-case and punctuated words normalize in Keyword Density.",
+      "category": "happy_path",
+      "status": "PASSED",
+      "duration_seconds": 0.9452877091243863,
+      "error_description": null
+    },
+    {
+      "nodeid": "automated-tests/tests/test_word_counter.py::test_hp_04_dynamic_recalculation_when_replacing_text[chromium]",
+      "scenario_id": "TC-HP-04",
+      "title": "Validate live reactive update of words, characters, and Top 3 on edit.",
+      "category": "happy_path",
+      "status": "PASSED",
+      "duration_seconds": 1.0609924579039216,
+      "error_description": null
+    },
+    {
+      "nodeid": "automated-tests/tests/test_word_counter.py::test_hp_05_hyphenated_compound_words_counted_as_single_keywords[chromium]",
+      "scenario_id": "TC-HP-05",
+      "title": "Validate hyphenated compound words remain intact in counts and Top 3.",
+      "category": "happy_path",
+      "status": "PASSED",
+      "duration_seconds": 0.8937170011922717,
+      "error_description": null
+    },
+    {
+      "nodeid": "automated-tests/tests/test_word_counter.py::test_bc_01_empty_editor_initial_and_after_clearing[chromium]",
+      "scenario_id": "TC-BC-01",
+      "title": "Validate zero-state boundary on initial load and after clearing text.",
+      "category": "boundary",
+      "status": "PASSED",
+      "duration_seconds": 4.014623708091676,
+      "error_description": null
+    },
+    {
+      "nodeid": "automated-tests/tests/test_word_counter.py::test_bc_02_single_character_and_single_word_singular_labels[chromium]",
+      "scenario_id": "TC-BC-02",
+      "title": "Validate minimum non-empty boundary (1 word / 1 character singular labels).",
+      "category": "boundary",
+      "status": "PASSED",
+      "duration_seconds": 2.876685665687546,
+      "error_description": null
+    },
+    {
+      "nodeid": "automated-tests/tests/test_word_counter.py::test_bc_03_fewer_than_three_unique_keywords[chromium]",
+      "scenario_id": "TC-BC-03",
+      "title": "Validate Keyword Density when fewer than 3 unique keywords exist.",
+      "category": "boundary",
+      "status": "PASSED",
+      "duration_seconds": 0.9457672082353383,
+      "error_description": null
+    },
+    {
+      "nodeid": "automated-tests/tests/test_word_counter.py::test_bc_04_tied_frequencies_in_top_three_keywords[chromium]",
+      "scenario_id": "TC-BC-04",
+      "title": "Validate tie-breaking order when Top 3 keywords have equal repetitions.",
+      "category": "boundary",
+      "status": "PASSED",
+      "duration_seconds": 2.0841484169941396,
+      "error_description": null
+    },
+    {
+      "nodeid": "automated-tests/tests/test_word_counter.py::test_bc_05_large_document_high_volume_counts[chromium]",
+      "scenario_id": "TC-BC-05",
+      "title": "Validate high-volume 600-word payload accuracy across counters and Top 3.",
+      "category": "boundary",
+      "status": "PASSED",
+      "duration_seconds": 0.9660863752942532,
+      "error_description": null
+    },
+    {
+      "nodeid": "automated-tests/tests/test_word_counter.py::test_neg_01_spaces_only_input_reports_zero_words[chromium]",
+      "scenario_id": "TC-NEG-01",
+      "title": "Validate spaces-only input counts characters but 0 words and 0 keywords.",
+      "category": "negative",
+      "status": "PASSED",
+      "duration_seconds": 2.820088208653033,
+      "error_description": null
+    },
+    {
+      "nodeid": "automated-tests/tests/test_word_counter.py::test_neg_02_newlines_only_input_reports_zero_words_and_characters[chromium]",
+      "scenario_id": "TC-NEG-02",
+      "title": "Validate line-breaks-only input does not inflate words or characters.",
+      "category": "negative",
+      "status": "PASSED",
+      "duration_seconds": 2.99575887597166,
+      "error_description": null
+    },
+    {
+      "nodeid": "automated-tests/tests/test_word_counter.py::test_neg_03_special_symbols_only_input_rejected_as_words[chromium]",
+      "scenario_id": "TC-NEG-03",
+      "title": "Validate pure special symbols count as characters only, not words/keywords.",
+      "category": "negative",
+      "status": "PASSED",
+      "duration_seconds": 3.2501746672205627,
+      "error_description": null
+    },
+    {
+      "nodeid": "automated-tests/tests/test_word_counter.py::test_neg_04_stop_words_only_input_yields_empty_keyword_density[chromium]",
+      "scenario_id": "TC-NEG-04",
+      "title": "Validate stop-words-only input counts words/chars but leaves Keyword Density empty.",
+      "category": "negative",
+      "status": "PASSED",
+      "duration_seconds": 3.2254071680363268,
+      "error_description": null
+    },
+    {
+      "nodeid": "automated-tests/tests/test_word_counter.py::test_neg_05_repeated_numbers_and_symbols_do_not_pollute_keyword_density[chromium]",
+      "scenario_id": "TC-NEG-05",
+      "title": "Validate repeated numbers and symbol noise do not enter Keyword Density.",
+      "category": "negative",
+      "status": "PASSED",
+      "duration_seconds": 1.0689826251473278,
+      "error_description": null
+    }
+  ],
+  "pass_rate_percent": 100.0
+}

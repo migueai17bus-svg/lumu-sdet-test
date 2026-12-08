@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>WordCounter Automated Test Summary Report</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 32px; color: #1f2937; background: #f9fafb; }
+    .container { max-width: 1120px; margin: 0 auto; background: #ffffff; padding: 28px 32px; border-radius: 10px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); }
+    h1 { margin-top: 0; font-size: 1.6rem; }
+    .meta { color: #6b7280; font-size: 0.9rem; }
+    .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 20px 0 28px; }
+    .kpi { padding: 16px; border-radius: 8px; border: 1px solid #e5e7eb; background: #f8fafc; }
+    .kpi .label { font-size: 0.82rem; text-transform: uppercase; color: #64748b; letter-spacing: 0.04em; }
+    .kpi .value { font-size: 1.8rem; font-weight: 700; margin-top: 4px; }
+    .kpi.passed .value { color: #15803d; }
+    .kpi.failed .value { color: #b91c1c; }
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 0.92rem; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #e5e7eb; vertical-align: top; }
+    th { background: #f3f4f6; font-weight: 600; }
+    .badge { display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 0.78rem; font-weight: 600; }
+    .status-passed { background: #dcfce7; color: #166534; }
+    .status-failed { background: #fee2e2; color: #991b1b; }
+    .status-skipped { background: #fef3c7; color: #92400e; }
+    .failure-card { border-left: 4px solid #dc2626; background: #fef2f2; padding: 12px 16px; border-radius: 6px; margin-bottom: 12px; }
+    .failure-card h3 { margin: 0 0 6px; font-size: 1rem; color: #991b1b; }
+    pre { margin: 6px 0 0; white-space: pre-wrap; word-break: break-word; font-size: 0.83rem; background: #111827; color: #f9fafb; padding: 10px; border-radius: 6px; }
+    .ok-msg { color: #15803d; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Automated Test Suite &ndash; Execution Summary Report</h1>
+    <p class="meta">Target: <a href="https://wordcounter.net/">https://wordcounter.net/</a> | Generated: 2026-12-08 08:36:20 UTC | Duration: 31.64s</p>
+    <div class="kpis">
+      <div class="kpi"><div class="label">Scenarios Executed</div><div class="value">21</div></div>
+      <div class="kpi passed"><div class="label">Passed</div><div class="value">21</div></div>
+      <div class="kpi failed"><div class="label">Failed</div><div class="value">0</div></div>
+      <div class="kpi"><div class="label">Pass Rate</div><div class="value">100.0%</div></div>
+    </div>
+    <h2>Failed Scenarios &amp; Error Descriptions</h2>
+    <p class='ok-msg'>No failed scenarios (0 failures).</p>
+    <h2>Scenario Breakdown</h2>
+    <table>
+      <thead>
+        <tr><th>ID</th><th>Category</th><th>Scenario</th><th>Status</th><th>Duration</th><th>Error Description</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>test_build_summary_counter_pattern_plural_singular_and_thousands</code></td><td><code>general</code></td><td>test_build_summary_counter_pattern_plural_singular_and_thousands</td><td><span class='badge status-passed'>PASSED</span></td><td>0.00s</td><td>&mdash;</td></tr><tr><td><code>test_parse_keyword_badge_invalid_raises</code></td><td><code>general</code></td><td>test_parse_keyword_badge_invalid_raises</td><td><span class='badge status-passed'>PASSED</span></td><td>0.00s</td><td>&mdash;</td></tr><tr><td><code>test_parse_keyword_badge_valid</code></td><td><code>general</code></td><td>test_parse_keyword_badge_valid</td><td><span class='badge status-passed'>PASSED</span></td><td>0.00s</td><td>&mdash;</td></tr><tr><td><code>test_extract_concise_error_prefers_pytest_e_lines</code></td><td><code>general</code></td><td>test_extract_concise_error_prefers_pytest_e_lines</td><td><span class='badge status-passed'>PASSED</span></td><td>0.00s</td><td>&mdash;</td></tr><tr><td><code>test_parse_scenario_metadata_extracts_id_and_title</code></td><td><code>general</code></td><td>test_parse_scenario_metadata_extracts_id_and_title</td><td><span class='badge status-passed'>PASSED</span></td><td>0.00s</td><td>&mdash;</td></tr><tr><td><code>test_summary_reporter_tracks_passed_failed_and_writes_all_formats</code></td><td><code>general</code></td><td>test_summary_reporter_tracks_passed_failed_and_writes_all_formats</td><td><span class='badge status-passed'>PASSED</span></td><td>0.00s</td><td>&mdash;</td></tr><tr><td><code>TC-HP-01</code></td><td><code>happy_path</code></td><td>Validate words, characters, and distinct Top 3 keywords on standard text.</td><td><span class='badge status-passed'>PASSED</span></td><td>2.36s</td><td>&mdash;</td></tr><tr><td><code>TC-HP-02</code></td><td><code>happy_path</code></td><td>Validate multi-line paragraph counts and default stop-word exclusion.</td><td><span class='badge status-passed'>PASSED</span></td><td>2.12s</td><td>&mdash;</td></tr><tr><td><code>TC-HP-03</code></td><td><code>happy_path</code></td><td>Validate mixed-case and punctuated words normalize in Keyword Density.</td><td><span class='badge status-passed'>PASSED</span></td><td>0.95s</td><td>&mdash;</td></tr><tr><td><code>TC-HP-04</code></td><td><code>happy_path</code></td><td>Validate live reactive update of words, characters, and Top 3 on edit.</td><td><span class='badge status-passed'>PASSED</span></td><td>1.06s</td><td>&mdash;</td></tr><tr><td><code>TC-HP-05</code></td><td><code>happy_path</code></td><td>Validate hyphenated compound words remain intact in counts and Top 3.</td><td><span class='badge status-passed'>PASSED</span></td><td>0.89s</td><td>&mdash;</td></tr><tr><td><code>TC-BC-01</code></td><td><code>boundary</code></td><td>Validate zero-state boundary on initial load and after clearing text.</td><td><span class='badge status-passed'>PASSED</span></td><td>4.01s</td><td>&mdash;</td></tr><tr><td><code>TC-BC-02</code></td><td><code>boundary</code></td><td>Validate minimum non-empty boundary (1 word / 1 character singular labels).</td><td><span class='badge status-passed'>PASSED</span></td><td>2.88s</td><td>&mdash;</td></tr><tr><td><code>TC-BC-03</code></td><td><code>boundary</code></td><td>Validate Keyword Density when fewer than 3 unique keywords exist.</td><td><span class='badge status-passed'>PASSED</span></td><td>0.95s</td><td>&mdash;</td></tr><tr><td><code>TC-BC-04</code></td><td><code>boundary</code></td><td>Validate tie-breaking order when Top 3 keywords have equal repetitions.</td><td><span class='badge status-passed'>PASSED</span></td><td>2.08s</td><td>&mdash;</td></tr><tr><td><code>TC-BC-05</code></td><td><code>boundary</code></td><td>Validate high-volume 600-word payload accuracy across counters and Top 3.</td><td><span class='badge status-passed'>PASSED</span></td><td>0.97s</td><td>&mdash;</td></tr><tr><td><code>TC-NEG-01</code></td><td><code>negative</code></td><td>Validate spaces-only input counts characters but 0 words and 0 keywords.</td><td><span class='badge status-passed'>PASSED</span></td><td>2.82s</td><td>&mdash;</td></tr><tr><td><code>TC-NEG-02</code></td><td><code>negative</code></td><td>Validate line-breaks-only input does not inflate words or characters.</td><td><span class='badge status-passed'>PASSED</span></td><td>3.00s</td><td>&mdash;</td></tr><tr><td><code>TC-NEG-03</code></td><td><code>negative</code></td><td>Validate pure special symbols count as characters only, not words/keywords.</td><td><span class='badge status-passed'>PASSED</span></td><td>3.25s</td><td>&mdash;</td></tr><tr><td><code>TC-NEG-04</code></td><td><code>negative</code></td><td>Validate stop-words-only input counts words/chars but leaves Keyword Density empty.</td><td><span class='badge status-passed'>PASSED</span></td><td>3.23s</td><td>&mdash;</td></tr><tr><td><code>TC-NEG-05</code></td><td><code>negative</code></td><td>Validate repeated numbers and symbol noise do not enter Keyword Density.</td><td><span class='badge status-passed'>PASSED</span></td><td>1.07s</td><td>&mdash;</td></tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>
